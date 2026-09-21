@@ -61,6 +61,15 @@ const SHOWS = [
     soldOut: false,
   },
   {
+    date: "2026-10-28",
+    venue: "Natalie's Grandview",
+    address: "945 King Ave, Columbus, OH 43212",
+    city: "Columbus, OH",
+    time: "8:00–9:30 PM",
+    tickets: "",
+    soldOut: false,
+  },
+  {
     date: "2026-12-19",
     venue: "Eldorado's Bar Food & Spirits",
     address: "4968 N High St, Columbus, OH 43214",
