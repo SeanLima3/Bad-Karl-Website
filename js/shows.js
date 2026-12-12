@@ -3,6 +3,7 @@
 // Add a show as an object below. Past dates hide automatically.
 // date format: "YYYY-MM-DD". address is used for the Google Maps link.
 // tickets: "" means free / no tickets needed (the time shows instead).
+// title: optional event name shown above the venue (e.g. a party).
 // ============================================================
 
 const SHOWS = [
@@ -80,10 +81,11 @@ const SHOWS = [
   },
   {
     date: "2026-12-19",
+    title: "Eldorados Christmas Party",
     venue: "Eldorado's Bar Food & Spirits",
     address: "4968 N High St, Columbus, OH 43214",
     city: "Columbus, OH",
-    time: "7:00–9:00 PM",
+    time: "9:30 PM–12:45 AM",
     tickets: "",
     soldOut: false,
   },

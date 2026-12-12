@@ -40,6 +40,7 @@ document.addEventListener("DOMContentLoaded", function () {
             '<span class="show__year">' + d.getFullYear() + "</span>" +
           "</div>" +
           '<div class="show__info">' +
+            (s.title ? '<div class="show__title"></div>' : "") +
             '<div class="show__venue"></div>' +
             '<div class="show__city"></div>' +
           "</div>" +
@@ -57,6 +58,7 @@ document.addEventListener("DOMContentLoaded", function () {
         } else {
           venueEl.textContent = s.venue;
         }
+        if (s.title) li.querySelector(".show__title").textContent = s.title;
         li.querySelector(".show__city").textContent = s.city;
         list.appendChild(li);
       });

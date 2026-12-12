@@ -232,6 +232,7 @@ a { color: inherit; text-decoration: none; }
 .show__year { display: block; font-size: 0.72rem; color: var(--teal-deep); }
 .show__info { min-width: 0; }
 .show__venue { font-size: 1.12rem; font-weight: 600; }
+.show__title { font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; color: var(--orange-dk); margin-bottom: 0.15rem; }
 .show__city { color: var(--teal-deep); font-size: 0.92rem; }
 .show__cta { white-space: nowrap; }
 .show__tickets {
